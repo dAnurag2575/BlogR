@@ -1,0 +1,14 @@
+services:
+  postgres:
+    image: postgres:18
+    environment:
+      POSTGRES_DB: ___
+      POSTGRES_USER: ___
+      POSTGRES_PASSWORD: ___
+    ports:
+      - "127.0.0.1:___:5432"
+    volumes:
+      - pgdata:___
+
+volumes:
+  pgdata:
